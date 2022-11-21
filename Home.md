@@ -1,6 +1,7 @@
 Welcome to the testing wiki!
 https://docs.google.com/document/u/3/d/1wDKvLmaO45DCo-khQZCqB9UBcFHRdaFv7IYclSEtP-8/mobilebasic
 
+https://docs.google.com/document/d/13BcKqrdhb9gVwkHTbho_DdKTEtc1TUJ6/edit?usp=drivesdk&ouid=106282073046643242163&rtpof=true&sd=true
 
 https://github.com/ssa-academy/senior-frontend-developer-assessment
 
