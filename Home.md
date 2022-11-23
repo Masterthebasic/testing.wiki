@@ -3,6 +3,15 @@ https://docs.google.com/document/u/3/d/1wDKvLmaO45DCo-khQZCqB9UBcFHRdaFv7IYclSEt
 
 https://docs.google.com/document/d/13BcKqrdhb9gVwkHTbho_DdKTEtc1TUJ6/edit?usp=drivesdk&ouid=106282073046643242163&rtpof=true&sd=true
 
+Html
+https://drive.google.com/file/d/13tMeeIV6SJSsqHySw-3buyq_t1OonR73/view?usp=drivesdk
+
+Js
+https://drive.google.com/file/d/142NbhCuBu6PMFX3dm3teuLF8qTsL8URw/view?usp=drivesdk
+
+Css
+https://drive.google.com/file/d/13uK6eajHvpyH0uVEJliF1RVVcMAFZtCL/view?usp=drivesdk
+
 https://github.com/ssa-academy/senior-frontend-developer-assessment
 
 <!DOCTYPE html> 
